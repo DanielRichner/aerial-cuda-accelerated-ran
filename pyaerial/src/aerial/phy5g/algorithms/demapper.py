@@ -137,10 +137,10 @@ class ModulationMapper:
 
         Gray coded using interleaved bit assignment.
         """
-        symbol = (1 - 2 * bits[0]) * (8 - (1 - 2 * bits[2])) * \
-            (4 - (1 - 2 * bits[4]) * (2 - (1 - 2 * bits[6]))) + \
-            1j * (1 - 2 * bits[1]) * (8 - (1 - 2 * bits[3])) * \
-            (4 - (1 - 2 * bits[5]) * (2 - (1 - 2 * bits[7])))
+        symbol = (1 - 2 * bits[0]) * (8 - (1 - 2 * bits[2]) * \
+            (4 - (1 - 2 * bits[4]) * (2 - (1 - 2 * bits[6])))) + \
+            1j * (1 - 2 * bits[1]) * (8 - (1 - 2 * bits[3]) * \
+            (4 - (1 - 2 * bits[5]) * (2 - (1 - 2 * bits[7]))))
         symbol /= cp.sqrt(170)
         return symbol
 
